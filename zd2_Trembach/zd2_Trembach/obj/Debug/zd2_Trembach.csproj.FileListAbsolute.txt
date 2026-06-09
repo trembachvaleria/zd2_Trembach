@@ -1,0 +1,15 @@
+D:\УП2\zd2_Trembach\zd2_Trembach\bin\Debug\zd2_Trembach.exe.config
+D:\УП2\zd2_Trembach\zd2_Trembach\bin\Debug\zd2_Trembach.exe
+D:\УП2\zd2_Trembach\zd2_Trembach\bin\Debug\zd2_Trembach.pdb
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.csproj.AssemblyReference.cache
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\MainWindow.g.cs
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\App.g.cs
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach_MarkupCompile.cache
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach_MarkupCompile.lref
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\MainWindow.baml
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.g.resources
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.Properties.Resources.resources
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.csproj.GenerateResource.cache
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.csproj.CoreCompileInputs.cache
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.exe
+D:\УП2\zd2_Trembach\zd2_Trembach\obj\Debug\zd2_Trembach.pdb
